@@ -33,6 +33,7 @@ def main():
 
     #To print something to the screen in Python.
     print("\n Hello Python Multiverse!\n\n")
+    user = input("Enter a number from 1-10: ")
 
 
 #Call the main function
